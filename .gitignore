@@ -1,0 +1,70 @@
+# Node.js dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+.next/
+out/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Env files
+.env
+.env.local
+.env.*.local
+
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage and testing
+coverage/
+.nyc_output/
+jest-cache/
+jest-html-reporters-*
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# TypeScript
+*.tsbuildinfo
+
+# Laravel specific (if applicable)
+vendor/
+storage/
+bootstrap/cache/
+.env.backup
+.env.example.local
+
+# Next.js specific (if applicable)
+.vercel/
+.next/
+
+# React specific (if applicable)
+*.env.development.local
+*.env.test.local
+*.env.production.local
+
+# Miscellaneous
+*.orig
+*.bak
